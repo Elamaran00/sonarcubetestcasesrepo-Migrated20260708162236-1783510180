@@ -1,0 +1,4 @@
+com\example\bookstore\repository\BookRepositoryTest.class
+com\example\bookstore\service\BookstoreApplicationTests.class
+com\example\bookstore\service\BookServiceTest.class
+com\example\bookstore\controller\BookControllerTest.class
