@@ -19,6 +19,10 @@
 
     <properties>
         <java.version>17</java.version>
+            <junit.jupiter.version>5.10.2</junit.jupiter.version>
+            <mockito.version>5.12.0</mockito.version>
+            <maven.surefire.version>3.2.5</maven.surefire.version>
+            <jacoco.version>0.8.12</jacoco.version>
     </properties>
 
     <dependencies>
@@ -54,7 +58,7 @@
             <plugin>
                 <groupId>org.jacoco</groupId>
                 <artifactId>jacoco-maven-plugin</artifactId>
-                <version>0.8.12</version>
+                <version>${jacoco.version}</version>
                 <executions>
                     <execution>
                         <goals>
@@ -69,6 +73,11 @@
                         </goals>
                     </execution>
                 </executions>
+            </plugin>
+                    <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-surefire-plugin</artifactId>
+                <version>${maven.surefire.version}</version>
             </plugin>
         </plugins>
     </build>
